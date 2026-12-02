@@ -38,4 +38,18 @@ public class Robot {
     public int getCursorPosition() {
         return cursorPosition;
     }
+
+    protected int moveForward(int steps) {
+        cursorPosition += steps;
+        return cursorPosition;
+    }
+
+    protected int moveBackwards(int steps) {
+        cursorPosition -= steps;
+        return  cursorPosition;
+    }
+
+    public int computeTravelledDistance() {
+        return 0;
+    }
 }
